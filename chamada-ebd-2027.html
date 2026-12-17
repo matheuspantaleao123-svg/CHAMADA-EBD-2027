@@ -571,7 +571,7 @@ td.n{font-family:var(--mono);padding:9px 8px}
     if (err) { pill.classList.add('err'); txt.textContent = 'Erro ao salvar'; return; }
     if (pending > 0) { pill.classList.add('saving'); txt.textContent = 'Salvando…'; return; }
     if (!S.loaded) { txt.textContent = 'Conectando…'; return; }
-    if (S.mode === 'neon') { pill.classList.add('neon'); txt.textContent = 'Neon conectado'; }
+    if (S.mode === 'neon') { pill.classList.add('neon'); txt.textContent = 'Nuvem ativa'; }
     else { pill.classList.add('local'); txt.textContent = 'Modo local'; }
   }
   function showErr(msg){ $('#bannerText').textContent = msg; $('#banner').hidden = false; }
@@ -591,7 +591,7 @@ td.n{font-family:var(--mono);padding:9px 8px}
       });
     }).catch(function(){
       setStatus(true);
-      showErr('Não foi possível sincronizar com o banco Neon agora. As alterações ficaram salvas neste aparelho.');
+      showErr('Não foi possível sincronizar com o banco agora. As alterações ficaram salvas neste aparelho.');
     }).then(function(){
       pending--;
       if (pending < 0) pending = 0;

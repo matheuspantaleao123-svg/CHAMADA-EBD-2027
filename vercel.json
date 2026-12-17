@@ -1,10 +1,5 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/chamada-ebd-2027.html" }
-  ],
-  "functions": {
-    "api/data.js": {
-      "includeFiles": "dados.json"
-    }
-  }
+  ]
 }
