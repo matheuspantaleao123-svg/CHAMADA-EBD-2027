@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "jovens": {"name":"Jovens","order":1,"students":[
+      {"id":"a01","name":"Artur Gabriel"},{"id":"a02","name":"Everthon Lucas"},{"id":"a03","name":"Gabriel Sales"},
+      {"id":"a04","name":"Giulia Soares"},{"id":"a05","name":"Grazielly Medeiros"},{"id":"a06","name":"Igor Pereira Simplício"},
+      {"id":"a07","name":"Khetyllein Mayane"},{"id":"a08","name":"Larissa Rebeca"},{"id":"a09","name":"Lucas Primo"},
+      {"id":"a10","name":"Maria Clara"},{"id":"a11","name":"Pedro Miguel"},{"id":"a12","name":"Raquel Souza"},
+      {"id":"a13","name":"Samuel Estevam"},{"id":"a14","name":"Samuel Rodrigues"},{"id":"a15","name":"Suzana Ester"},
+      {"id":"a16","name":"Thays Fabiola"},{"id":"a17","name":"Vitória Janine"},{"id":"a18","name":"Witória Gabriella"}]}
+  },
+  "att": {"jovens": {"marks":{},"part":{},"extra":{}}},
+  "config": {"main": {
+    "themes":{"q1":"O Trono da Graça: Encontrando Misericórdia e Ajuda na Supremacia de Cristo na Carta aos Hebreus"},
+    "titles":{"2027-01-03":"A Carta aos Hebreus","2027-01-10":"Preste Atenção nas Palavras de Deus","2027-01-17":"Não Tenha um Coração Mau e Infiel","2027-01-24":"Encontrando Misericórdia e Graça","2027-01-31":"Jesus, Nosso Sumo Sacerdote","2027-02-07":"Advertência contra a Apostasia","2027-02-14":"Novo Sacerdócio e Nova Lei","2027-02-21":"Um Concerto Melhor para a Humanidade","2027-02-28":"O Sacrifício que Deus Aceitou","2027-03-07":"O Novo e Vivo Caminho","2027-03-14":"Entre os Gigantes de Deus","2027-03-21":"Enquanto Corremos para o Alvo","2027-03-28":"Finalizando a Carreira"}
+  }}
+}

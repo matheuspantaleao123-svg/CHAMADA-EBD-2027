@@ -1,0 +1,19 @@
+CHAMADA EBD 2027 - como continuar em outra conta
+
+O que tem aqui
+- chamada-ebd-2027.html: a página da caderneta (52 domingos, 4 trimestres, chamada, caderneta, relatório).
+- dados.json: turma Jovens, os 18 alunos, tema do 1º trimestre e títulos das 13 lições.
+
+Importante
+Abrir o HTML direto no computador NÃO salva nada compartilhado. O armazenamento só funciona
+quando a página é publicada como artefato numa conta Claude.
+
+Passo a passo na outra conta
+1. Abra uma conversa nova no Claude.
+2. Anexe os dois arquivos (chamada-ebd-2027.html e dados.json).
+3. Peça: "Publique esta página como artefato com armazenamento (db) e depois grave
+   no banco os dados do dados.json: coleções classes, att e config."
+4. Use o botão Compartilhar do artefato para convidar outras pessoas por e-mail.
+
+Observação: as marcações de chamada feitas até agora eram apenas testes; o histórico real
+começa vazio. Se já houver chamadas reais, baixe o relatório CSV na aba Relatório antes de migrar.
